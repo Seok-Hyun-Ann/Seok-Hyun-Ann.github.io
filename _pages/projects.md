@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: 연구 과제와 개인 프로젝트
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [research, personal]
 horizontal: false
 ---
 
