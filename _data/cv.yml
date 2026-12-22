@@ -1,189 +1,144 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: 안석현 (Seokhyun Ann)
+  label: OT/ICS 네트워크 침입 탐지 · 대규모 언어 모델(LLM) 적용
+  email: seokhyun98@gmail.com
+  location: 대한민국
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: 공학석사 · 단국대학교 대학원 인공지능융합학과 (2026.08 졸업). 운영 중인 설비의 OT 네트워크 데이터 수집, 공정 시뮬레이터와 합성 공격 데이터 구축, LLM 판단 근거 검증을 연구했습니다.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: Seok-Hyun-Ann
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: 단국대학교 대학원
+        location: 용인
+        area: 인공지능융합학과 · Computer Security & OS Lab
+        studyType: 공학석사
+        start_date: 2024-09
+        end_date: 2026-08
         highlights:
-          - Description 1.
-          - Description 2.
+          - "석사학위논문: 산업 제어 시스템을 위한 대규모 언어 모델 기반 침입 탐지 모델 — 수처리 시스템을 중심으로"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+      - institution: 단국대학교
+        location: 용인
+        area: 소프트웨어학과 · SW보안 트랙
+        studyType: 학사 (편입)
+        start_date: 2022-03
+        end_date: 2024-08
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: 국책과제 iBEEMS (산업통상자원부 · 한국에너지기술평가원)
+        position: 연구원 · OT 네트워크 보안 담당
+        start_date: 2022-07
+        end_date: 2026-04
+        summary: 운영 중인 사무용 건물을 실증 현장으로 한 OT 네트워크 침입 탐지 (3년 10개월 참여)
         highlights:
-          - Relativity
-          - Description 2.
+          - IEC 62443의 구역과 통로 관점으로 수집 구간을 다시 정하고, 시간대를 나눈 세 차례 단계적 테스트로 영향을 측정한 뒤 약 한 달간 운영 지장 없이 수집
+          - tshark로 추출한 Modbus/TCP 필드 33개를 Random Forest로 판정하는 Streamlit 경보 시스템을 실증 건물에서 1주일 운영
+          - 운영 중 공조(HVAC) 장치의 센서 고장으로 패킷이 끊기자 해당 장치에 경보 발생
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: 단국대학교 Computer Security & OS Lab
+        position: 학부연구생 (2022.05 ~ 2024.08) · 석사과정 (2024.09 ~ 2026.08)
+        start_date: 2022-05
+        end_date: 2026-08
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "연구실 관리자 (2025.07 ~ 2026.08): 과제 행정 총괄과 프로젝트 일정 조율"
+          - "KISA 스마트공장 보안리빙랩: PLC 4대 · HMI 1대 트래픽 수집 담당, 수집 데이터가 OT 자산 식별 공저 논문(2023, 제2저자)에 사용"
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - title: ICT 챌린지 2026 「특별상 AWS상」
+        date: 2026-08
+        awarder: 과학기술정보통신부
+        summary: 트래픽 이미지화와 XAI 기반 봇넷 탐지 · 206개 팀 참가, 32개 팀 본선 진출 · 3인 팀
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: ITRC 학생창의자율과제 최우수상
+        date: 2026-08
+        awarder: 정보통신기획평가원(IITP)
+        summary: 과제 「트래픽 데이터 이미지화 및 XAI를 활용한 제로 트러스트 기반 봇넷 탐지 모델」 · 3인 팀
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "Domain Knowledge-Infused Synthetic Data Generation for LLM-Based ICS Intrusion Detection: Mitigating Data Scarcity and Imbalance"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Seokhyun Ann (제1저자, 6인)
+        publisher: Electronics (MDPI) 15(2), 371 · SCIE
+        releaseDate: 2026-01-14
+        url: https://doi.org/10.3390/electronics15020371
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: 수처리 플랜트 OT/ICS에서 침입탐지 데이터셋 생성을 위한 시뮬레이터 설계 및 구현
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - 안석현 (제1저자, 2인)
+        publisher: 사이버안보연구 3집 1호, pp.221-260 · 한국사이버안보학회
+        releaseDate: 2026-07-01
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: 산업 제어 시스템을 위한 대규모 언어 모델 기반 침입 탐지 모델 — 수처리 시스템을 중심으로
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - 안석현 (단독)
+        publisher: 석사학위논문 · 단국대학교 대학원
+        releaseDate: 2026-08-01
+
+      - title: 스마트 빌딩용 대규모 언어 모델 기반 침입 탐지 모델
+        authors:
+          - 안석현 (제1저자, 5인)
+        publisher: 한국소프트웨어감정평가학회 논문지(2026년 2월 「소프트웨어포렌식 논문지」로 개명) 20(4), pp.303-314 · KCI
+        releaseDate: 2024-12-01
+        url: https://doi.org/10.29056/jsav.2024.12.30
+
+      - title: A Preliminary Study on an Intrusion Detection Method Using Large Language Models in Industrial Control Systems
+        authors:
+          - Seokhyun Ann (제1저자, 3인)
+        publisher: IEEE ICUFN 2024, pp.600-602 · 부다페스트
+        releaseDate: 2024-07-01
+        url: https://doi.org/10.1109/ICUFN61752.2024.10625633
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: OT/ICS 보안
+        icon: fa-solid fa-industry
+        keywords: "Modbus/TCP, PCAP 분석(tcpdump, tshark, Wireshark), Scapy, pymodbus, NIST SP 800-82, IEC 62443, MITRE ATT&CK for ICS"
+
+      - name: AI · LLM
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, Hugging Face Transformers, PEFT(4bit QLoRA), OpenAI API, Llama 3.1/3.2, Qwen 2.5, Gemma"
+
+      - name: 머신러닝 · 평가
+        icon: fa-solid fa-chart-line
+        keywords: "scikit-learn, Random Forest, XGBoost, LightGBM, CatBoost, pandas, Grad-CAM, macro-F1, 판단 근거 품질 지표 설계"
+
+      - name: 개발
+        icon: fa-solid fa-code
+        keywords: "Python, Docker Compose, Git, Streamlit, React, TypeScript, Vite, Cloudflare Workers · D1, SQL, Firebase Authentication, Claude Code, Codex, ChatGPT"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
+      - name: 한국어
+        summary: "모국어"
 
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: 영어
+        summary: "TOEIC Speaking IM2 (2026.02) · IEEE ICUFN 2024 영어 발표"
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+      - name: LG Aimers 9기 — 온라인 1,090팀 중 18위, 오프라인 본선 33팀 중 9위
+        date: 2026-09
+        issuer: LG AI연구원
+        icon: fa-solid fa-trophy
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+      - name: DACON 딥보이스 탐지 AI 경진대회 — 480팀 중 75위
+        date: 2026-09
+        issuer: DACON
+        icon: fa-solid fa-trophy
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - name: Pre-SKALA 온라인 AI 부트캠프 수료
+        date: 2026-11
+        issuer: SK주식회사
+        icon: fa-solid fa-certificate
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: "특허 출원: 차량의 주행 경로 재구성을 위한 마스킹된 좌표 정보 복원 장치 및 방법"
+        summary: 공동 발명자 · 출원(등록 전)
+        start_date: 2024
+        end_date: 2024
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: SkillHub — Claude Code Skill 한국어 안내 웹 서비스
+        summary: 1인 개발 · React, TypeScript, Cloudflare Workers, D1 · 2026.11 공개, Skill 53개에서 110개(12.1)로 확장
+        start_date: 2026-10
+        end_date: present
