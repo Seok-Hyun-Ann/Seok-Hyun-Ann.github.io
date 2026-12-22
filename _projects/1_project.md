@@ -1,81 +1,28 @@
 ---
 layout: page
-title: project 1
-description: with background image
-img: assets/img/12.jpg
+title: iBEEMS 실증
+description: 운영 중인 건물의 OT 네트워크 침입 탐지 (국책과제, 2022.07 ~ 2026.04)
 importance: 1
-category: work
-related_publications: true
+category: research
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+**국책과제 iBEEMS** · 산업통상자원부 · 한국에너지기술평가원(KETEP) · 연구원(OT 네트워크 보안 담당) · 3년 10개월 참여
+실증 현장: 운영 중인 사무용 건물
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+#### 문제
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+전달받은 구성과 실제 네트워크가 달랐고, 사무망과 설비망이 분리되어 있지 않았습니다. 건물 담당자분은 스캐닝으로 설비가 오작동할까 우려했습니다.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+#### 한 일
 
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+- IEC 62443의 구역과 통로(Zone/Conduit) 관점을 참고해 수집 구간을 다시 정했습니다.
+- NIST SP 800-82를 참고해 능동·수동 스캐닝의 차이를 설명하고, 시간대를 나눈 단계적 테스트를 제안했습니다. 매번 테스트 전후의 지연 시간과 초당 패킷 수를 비교했습니다.
+- 세 차례 결과를 공유해 수집 범위를 합의했고, 약 한 달간 건물 운영에 지장 없이 데이터를 수집했습니다.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
+#### 탐지 시스템
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+- tshark로 추출한 Modbus/TCP 필드 33개를 Random Forest로 판정해 Streamlit 경보 화면에 표시하는 시스템을 구현했습니다.
+- 연구실에서 검증한 뒤 실증 건물에 적용해 1주일간 운영했습니다. 이 시스템의 경보가 기존 설비 알람과 함께 발생하면 이상 여부를 교차 확인할 수 있습니다.
+- 운영 중 공조(HVAC) 장치의 센서 고장으로 패킷이 전송되지 않자, 그 장치에 경보가 발생했습니다.
 
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
+**기술** Python · tshark · Modbus/TCP · Random Forest · Streamlit · NIST SP 800-82 · IEC 62443 · MITRE ATT&CK for ICS

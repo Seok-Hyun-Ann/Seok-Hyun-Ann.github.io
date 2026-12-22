@@ -1,81 +1,49 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
-img: assets/img/3.jpg
+title: 수처리 공정 시뮬레이터
+description: 침입 탐지 데이터셋을 만드는 공정–네트워크 연계 시뮬레이터 (사이버안보연구, 제1저자)
+img: assets/img/research/fig5-watertreatment.png
 importance: 2
-category: work
-giscus_comments: true
+category: research
+related_publications: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+석사과정 연구 · 연구 기간 약 3개월 · 직접 설계·구현 · 『사이버안보연구』 게재(제1저자) · 석사학위논문의 실험 환경
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+#### 문제
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+실제 수처리 시설은 공정 중단 위험 때문에 공격 실험을 할 수 없고, 공개 데이터셋은 조건을 바꿔 다시 수집할 수 없습니다.
+
+#### 설계와 구현
+
+- NIST SP 800-82를 참고해 감시·운영, 제어 장치, 물리 공정의 3계층으로 설계했습니다.
+- IEC 62443의 구역과 통로 개념을 참고해 공격 구간을 HMI와 PLC 사이 Modbus/TCP 통신으로 정의했습니다.
+- 원수 유입, pH 조정, 염소 주입 3단계 공정을 HMI 2대, PLC 3대, 공격자 노드로 구현했습니다.
+- MITRE ATT&CK for ICS 기반 공격 시나리오 7개(설정값 변조, 비인가 명령, 반복 I/O, 태그 식별, DoS, 보고 메시지 위조, MitM)를 실행해 PCAP, 공정 상태 로그, 공격 라벨을 같은 시간축으로 수집했습니다.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/research/fig5-watertreatment.png" title="수처리 시스템 실험 환경 구조" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
+    수처리 시스템 실험 환경 구조
 </div>
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+#### 결과
+
+- 정상 운전 12시간, 974,199개 패킷으로 기준선을 확보했습니다.
+- 공격 유형마다 네트워크 계층과 공정 계층에서 보이는 특성이 달랐습니다. 보고 메시지 위조는 기능 코드만으로 구분되지 않아 공정 로그가 함께 필요하다는 것을 확인했습니다.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/research/fig6-netproc.png" title="공격 구간 네트워크/공정 시계열" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
+    설정값 변조 공격 구간의 네트워크(FC06 요청)와 공정(pH, 밸브 상태) 시계열 연계
 </div>
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+**기술** Python · Docker Compose · pymodbus · Scapy · tcpdump · Modbus/TCP
 
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
+{% cite ann2026simulator %}

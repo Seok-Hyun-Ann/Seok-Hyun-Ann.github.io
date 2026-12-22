@@ -1,80 +1,19 @@
 ---
 layout: page
-title: project 9
-description: another project with an image 🎉
-img: assets/img/6.jpg
-importance: 4
-category: fun
+title: OT/ICS 오픈소스 도구
+description: GitHub에 공개한 OT 보안 · 탐지 도구 모음
+importance: 2
+category: personal
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+GitHub [@Seok-Hyun-Ann](https://github.com/Seok-Hyun-Ann)에 공개한 도구입니다.
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
-
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
-
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
+| 저장소 | 내용 |
+| :--- | :--- |
+| [ot-asset-intelligence-korea](https://github.com/Seok-Hyun-Ann/ot-asset-intelligence-korea) | OT 자산 취약점 · 공격 경로 관리 플랫폼 (증거 등급 기반 적용성 판정, 공격 경로, 조치 큐) |
+| [WaterTreatment-ICS-Simulator](https://github.com/Seok-Hyun-Ann/WaterTreatment-ICS-Simulator) | 수처리 시설 산업제어시스템(ICS) 시뮬레이터 |
+| [protocol-compare](https://github.com/Seok-Hyun-Ann/protocol-compare) | Modbus/TCP 캡처를 BACnet/IP · OPC UA로 재생해 패킷 차이 비교 |
+| [mini-smart-factory](https://github.com/Seok-Hyun-Ann/mini-smart-factory) | PLC(ST) 프로그램을 WebAssembly로 돌려 3D 분류 컨베이어를 움직이는 가상 시운전 데모 ([바로 보기](https://seok-hyun-ann.github.io/mini-smart-factory/)) |
+| [plc-sorting-conveyor-st](https://github.com/Seok-Hyun-Ann/plc-sorting-conveyor-st) | 분류 컨베이어 PLC 제어 프로그램 (IEC 61131-3 ST, MATIEC 빌드 · 자동 테스트) |
+| [soc-threat-dashboard](https://github.com/Seok-Hyun-Ann/soc-threat-dashboard) | Windows SOC 대시보드: 위협 피드, Sysmon + SigmaHQ 탐지, ATT&CK 커버리지 |
+| [NIDS-Win](https://github.com/Seok-Hyun-Ann/NIDS-Win) · [NIDS-Linux](https://github.com/Seok-Hyun-Ann/NIDS-Linux) | 시간대별 기준선으로 이상 트래픽을 찾고 쉬운 말로 설명하는 네트워크 이상 탐지기 |
