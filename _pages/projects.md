@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: 프로젝트
 permalink: /projects/
 description: 연구 과제와 개인 프로젝트
 nav: true
 nav_order: 3
-display_categories: [research, personal]
+display_categories: [연구, 개인]
 horizontal: false
 ---
 

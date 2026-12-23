@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: 논문
 description: 제1저자 논문 5편 · 최신순
 nav: true
 nav_order: 2

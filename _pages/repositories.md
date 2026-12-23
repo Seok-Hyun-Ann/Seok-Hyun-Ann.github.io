@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: 저장소
 description: GitHub에 공개한 저장소
 nav: true
 nav_order: 4
