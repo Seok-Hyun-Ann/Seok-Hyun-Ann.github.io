@@ -611,9 +611,117 @@ ul.tags {
 
 /* Repositories */
 
-.repositories h2,
-.post h4 {
+h2.repo-group {
+  font-size: 20px;
   font-weight: 800;
+  margin: 2.2rem 0 1rem;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 16px;
+}
+
+a.repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 24px;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  background: var(--global-card-bg-color);
+  text-decoration: none;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+
+  span {
+    color: inherit;
+  }
+
+  .repo-name {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--global-text-color);
+    overflow-wrap: anywhere;
+  }
+
+  &:hover .repo-name {
+    color: var(--global-theme-color);
+  }
+
+  .repo-desc {
+    flex: 1;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--global-text-color-light);
+  }
+
+  .repo-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    font-size: 13px;
+  }
+
+  .repo-lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 4px;
+    font-weight: 600;
+    color: var(--global-text-color);
+  }
+
+  .repo-tag {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--soft);
+    color: var(--global-text-color-light);
+  }
+}
+
+.lang-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8b8fa3;
+}
+
+.lang-python {
+  background: #3572a5;
+}
+
+.lang-javascript {
+  background: #e5c93c;
+}
+
+.lang-iec-61131-3-st {
+  background: #2f9e6b;
+}
+
+.repo-more {
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.repo-card {
+    transition: none;
+  }
 }
 
 /* Footer */
