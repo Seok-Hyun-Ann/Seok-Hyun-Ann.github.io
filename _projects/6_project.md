@@ -3,7 +3,7 @@ layout: page
 title: ICT 챌린지 2026
 description: 트래픽 이미지화와 XAI 기반 봇넷 탐지 · 특별상 AWS상 · ITRC 최우수상
 importance: 6
-category: research
+category: 연구
 ---
 
 <code>2026.03 ~ 2026.08</code> · 3인 팀 · 모델링(피처 순위화와 3채널 이미지 입력 설계)과 오탐·미탐 원인 분석 담당 · 경량화와 시연은 팀원 담당

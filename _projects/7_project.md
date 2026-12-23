@@ -3,7 +3,7 @@ layout: page
 title: KISA 스마트공장 보안리빙랩
 description: OT 자산 식별용 트래픽 수집 (학부연구생, 데이터 수집 담당)
 importance: 7
-category: research
+category: 연구
 ---
 
 학부연구생 시기 · 데이터 수집 담당

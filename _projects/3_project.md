@@ -4,7 +4,7 @@ title: 도메인 지식 주입형 합성 데이터
 description: LLM 기반 ICS 침입 탐지를 위한 합성 공격 데이터 생성 (MDPI Electronics, SCIE)
 img: assets/img/research/fig1-icssim.png
 importance: 3
-category: research
+category: 연구
 related_publications: true
 ---
 

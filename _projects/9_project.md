@@ -3,7 +3,7 @@ layout: page
 title: OT/ICS 오픈소스 도구
 description: GitHub에 공개한 OT 보안 · 탐지 도구 모음
 importance: 2
-category: personal
+category: 개인
 ---
 
 GitHub [@Seok-Hyun-Ann](https://github.com/Seok-Hyun-Ann)에 공개한 도구입니다.

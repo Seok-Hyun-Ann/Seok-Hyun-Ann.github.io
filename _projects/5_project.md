@@ -4,7 +4,7 @@ title: 스마트 빌딩 LLM 침입 탐지
 description: 빌딩 자동화(HVAC) 환경의 LLM 기반 침입 탐지 모델 (한국소프트웨어감정평가학회 논문지, 제1저자)
 img: assets/img/research/fig7-hvac.png
 importance: 5
-category: research
+category: 연구
 related_publications: true
 ---
 

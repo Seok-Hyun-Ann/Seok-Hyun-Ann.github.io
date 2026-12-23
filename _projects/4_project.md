@@ -4,7 +4,7 @@ title: LLM 판단 근거 검증
 description: 석사학위논문 — 산업 제어 시스템을 위한 LLM 기반 침입 탐지 모델
 img: assets/img/research/fig4-architecture.png
 importance: 4
-category: research
+category: 연구
 related_publications: true
 ---
 

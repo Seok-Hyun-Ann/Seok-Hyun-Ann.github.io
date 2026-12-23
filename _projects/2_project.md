@@ -4,7 +4,7 @@ title: 수처리 공정 시뮬레이터
 description: 침입 탐지 데이터셋을 만드는 공정–네트워크 연계 시뮬레이터 (사이버안보연구, 제1저자)
 img: assets/img/research/fig5-watertreatment.png
 importance: 2
-category: research
+category: 연구
 related_publications: true
 ---
 

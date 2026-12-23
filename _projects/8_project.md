@@ -3,7 +3,7 @@ layout: page
 title: SkillHub
 description: Claude Code Skill을 한국어로 찾고 바로 써 보는 웹 서비스 (1인, 2026.10 ~)
 importance: 1
-category: personal
+category: 개인
 ---
 
 <code>2026.10 ~ 현재</code> · 1인 · 설계하고 AI 코딩 도구를 활용해 구현 · 2026.11 공개 · [skillhub.skillhub-lab.workers.dev](https://skillhub.skillhub-lab.workers.dev)

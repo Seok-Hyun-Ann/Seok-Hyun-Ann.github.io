@@ -3,7 +3,7 @@ layout: page
 title: iBEEMS 실증
 description: 운영 중인 건물의 OT 네트워크 침입 탐지 (국책과제, 2022.07 ~ 2026.04)
 importance: 1
-category: research
+category: 연구
 ---
 
 **국책과제 iBEEMS** · 산업통상자원부 · 한국에너지기술평가원(KETEP) · 연구원(OT 네트워크 보안 담당) · 3년 10개월 참여
