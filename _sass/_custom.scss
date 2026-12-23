@@ -441,6 +441,11 @@ ul.tags {
     margin-top: 2.4rem;
   }
 
+  ol.bibliography li .col-sm-8 {
+    flex: 1 1 0;
+    max-width: none;
+  }
+
   ol.bibliography li {
     margin: 0;
     padding: 20px 0;
@@ -565,7 +570,7 @@ ul.tags {
       font-weight: 700;
       line-height: 1.35;
       letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
+      margin: 0 0 0.5rem;
     }
 
     .card-text {
